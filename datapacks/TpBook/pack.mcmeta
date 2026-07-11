@@ -1,0 +1,9 @@
+{
+    "pack": {
+        "description": {
+            "translate": "",
+            "fallback": "Book"
+        },
+        "pack_format": 57
+    }
+}
